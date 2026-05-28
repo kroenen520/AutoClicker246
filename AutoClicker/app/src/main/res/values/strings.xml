@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自动点击器</string>
+    <string name="permission_required">需要权限</string>
+    <string name="overlay_permission_msg">请授予悬浮窗权限以使用本应用</string>
+    <string name="accessibility_permission_msg">请开启无障碍服务以实现自动点击</string>
+    <string name="grant_permission">授予权限</string>
+    <string name="open_accessibility">打开无障碍设置</string>
+    <string name="status_running">运行中</string>
+    <string name="status_stopped">已停止</string>
+</resources>
